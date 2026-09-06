@@ -3,7 +3,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 export default function Navbar() {
-  const pathname = usePathname();
+  const path_name = usePathname();
 
   const navLinks = [
     { label: "About", href: "/about" },
@@ -14,13 +14,18 @@ export default function Navbar() {
   return (
     <header className="sticky top-0 z-50 backdrop-blur-md bg-background/80 border-b border-white/10">
       <div className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
-        <Link href="/" className="font-bold text-lg tracking-tight text-foreground hover:text-accent-cyan transition"
-          >Portfolio<span className="text-accent-cyan">.</span>
+        {/* Home Page */}
+        <Link 
+          href="/" 
+          className="font-bold text-2xl tracking-tight text-foreground hover:text-accent-cyan transition"
+        >
+          Portfolio<span className="text-accent-cyan">.</span>
         </Link>
 
-        <nav className="hidden md:flex items-center gap-8 text-sm">
+        {/* Page Navigation Links */}
+        <nav className="hidden md:flex items-center gap-8 text-xl ">
           {navLinks.map((link) => {
-            const isActive = pathname === link.href;
+            const isActive = path_name === link.href;
             return (
               <Link
                 key={link.href}
@@ -35,9 +40,11 @@ export default function Navbar() {
               </Link>
             );
           })}
+          
+          {/* Contact Button*/}
           <Link
             href="/contact"
-            className="px-4 py-2 rounded-lg bg-accent-violet hover:opacity-90 text-white font-medium transition"
+            className="px-5 py-2.5 text-base rounded-lg bg-accent-violet hover:opacity-90 text-white font-medium transition"
           >
             Get in Touch
           </Link>

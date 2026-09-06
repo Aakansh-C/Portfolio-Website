@@ -8,11 +8,11 @@ export default function ChatBot() {
 
   // Message object structure, role and content
   // Intializes the chat with a welcome message
-  const [messages, setMessages] = useState([
+  const [messages, set_Messages] = useState([
     {
       role: "assistant",
       content:
-        "Hi there! I'm Aakansh's AI representative. Feel free to ask me anything about my research, projects, tech stack, or background.",
+        "Hi there! I'm Aakansh 2.0. Feel free to ask me anything about my research work, projects, tech stack, or background. I'm here to help!",
     },
   ]);
 
@@ -21,8 +21,8 @@ export default function ChatBot() {
       - Current loading prevents multiple submissions and shows a loading indicator
       -
   */
-  const [input, setInput] = useState("");
-  const [loading, setLoading] = useState(false);
+  const [input, set_Input] = useState("");
+  const [loading, set_Loading] = useState(false);
   const messagesEndRef = useRef(null);  
 
   // Auto-Scroll Logic
@@ -45,10 +45,10 @@ const handleSubmit = async (e) => {
     const currentInput = input;
 
     // Reset Input and set loading state to true
-    const userMessage = { role: "user", content: currentInput };
-    setMessages((prev) => [...prev, userMessage]);
-    setInput("");
-    setLoading(true);
+    const user_Message = { role: "user", content: currentInput };
+    set_Messages((prev) => [...prev, user_Message]);
+    set_Input("");
+    set_Loading(true);
 
     // September 3rd: Works on local machine through local host connects
     // Once the website is deployed using Vercel, a new proxy will be created to connect to the backend API. 
@@ -69,14 +69,13 @@ const handleSubmit = async (e) => {
 
       // Parse the response and update the messages state with response
       const data = await response.json();
-      setMessages((prev) => [
+      set_Messages((prev) => [
         ...prev,
-        // Fixed: Use data.response to match app.py's return payload
         { role: "assistant", content: data.response },
       ]);
 
     } catch (error) {
-      setMessages((prev) => [
+      set_Messages((prev) => [
         ...prev,
         {
           role: "assistant",
@@ -85,7 +84,7 @@ const handleSubmit = async (e) => {
         },
       ]);
     } finally {
-      setLoading(false);
+      set_Loading(false);
     }
   };
 
@@ -106,17 +105,12 @@ const handleSubmit = async (e) => {
           </div>
           <div>
             <h2 className="text-base font-semibold text-foreground flex items-center gap-2">
-              Aakansh's AI Representative
-              <span className="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+              Aakansh 2.0
             </h2>
             <p className="text-xs text-foreground/60">
               Powered by local RAG & Llama-3.2
             </p>
           </div>
-        </div>
-        <div className="hidden sm:flex items-center gap-1.5 text-xs text-accent-cyan font-mono bg-accent-cyan/10 px-2.5 py-1 rounded-md border border-accent-cyan/20">
-          <Sparkles size={13} />
-          <span>Interactive Context</span>
         </div>
       </div>
 
@@ -169,7 +163,7 @@ const handleSubmit = async (e) => {
         {samplePrompts.map((prompt, i) => (
           <button
             key={i}
-            onClick={() => setInput(prompt)}
+            onClick={() => set_Input(prompt)}
             className="text-xs px-3 py-1 rounded-full border border-white/10 bg-white/[0.03] hover:border-accent-cyan/40 text-foreground/70 hover:text-foreground transition"
           >
             {prompt}
@@ -185,7 +179,7 @@ const handleSubmit = async (e) => {
         <input
           type="text"
           value={input}
-          onChange={(e) => setInput(e.target.value)}
+          onChange={(e) => set_Input(e.target.value)}
           placeholder="Ask a question about Aakansh's resume, projects, or background..."
           className="flex-1 bg-white/[0.05] border border-white/10 focus:border-accent-cyan text-foreground placeholder:text-foreground/40 rounded-xl px-4 py-2.5 text-sm outline-none transition"
         />

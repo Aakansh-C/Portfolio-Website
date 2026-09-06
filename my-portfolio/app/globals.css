@@ -40,3 +40,14 @@ body {
   --color-accent-violet: #DC2626;
   --color-accent-cyan: #71717A ;
 }
+
+
+/* Theme 4 (Emerald / Forest Terminal) */
+/*
+@theme {
+  --color-background: #06140e;
+  --color-foreground: #ecfdf5;
+  --color-accent-violet: #059669;
+  --color-accent-cyan: #34d399;
+}
+*/

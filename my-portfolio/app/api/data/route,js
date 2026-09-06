@@ -1,6 +1,0 @@
-import { NextResponse } from 'next/server';
-
-export async function GET(request) {
-  // Add backend logic, database queries, or external API calls here
-  return NextResponse.json({ success: true, message: "Backend is connected!" });
-}
