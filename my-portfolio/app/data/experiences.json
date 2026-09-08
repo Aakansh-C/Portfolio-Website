@@ -1,0 +1,32 @@
+[
+  {
+    "id": "combine-lab",
+    "role": "Computer Vision & AI Research Assistant",
+    "company": "Faculty of Engineering, Civil and Environmental Engineering Dept, University of Alberta",
+    "location": "Edmonton, AB",
+    "period": "May 2026 - Present",
+    "type": "Research",
+    "description": "Developed an image segementation pipeline based on the Unet architecture & Structured and performed large-scale solar analysis for photovoltaic (PV) energy generation for University of Alberta campus buildings",
+    "highlights": [
+      "Engineered an end-to-end semantic segmentation pipeline using a U-Net backbone to detect fine-grained surface defects and structural cracks across tiled concrete imagery.",
+      "Integrated CutMix data augmentation techniques into the training workflow, doubling validation Dice coefficients by mitigating background noise and class imbalance.",
+      "Optimized loss functions and evaluation protocols to evaluate Dice and IoU metrics, consistently outperforming baseline segmentation models on low-contrast structural surfaces.",
+      "Curated and annotated a custom 40+ image benchmark dataset, applying targeted image-processing filters to enhance fine-crack visibility and boost edge detection."
+    ],
+    "skills": ["PyTorch", "Tensor Flow", "OpenCV", "UNet", "Python", "Data Augmentation", "Google Suite Apps", "ForgeSolar", "MatLab"]
+  },
+
+  {
+    "id": "SRA",
+    "role": "Senior Resident Assitant",
+    "company": "Residence Life",
+    "location": "Edmonton, AB",
+    "period": "August 2023 - October 2024 ",
+    "type": "Support Staff",
+    "description": "*********************",
+    "highlights": [
+      "**************"
+    ],
+    "skills": ["***"]
+  }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "id": "RAG-chatbot",
+    "title": "Portfolio AI Twin & RAG Pipeline",
+    "category": "Artificial Intelligence",
+    "description": "A Retrieval-Augmented Generation chatbot mimicking my technical background and experiences, embedded directly into my portfolio website via an API connection",
+    "highlights": [
+        "Vector search with ChromaDB and custom MMR retrieval",
+        "Local quantized inference using Ollama with deterministic context limits",
+        "Tested parameters were chosen for chunk size and retrival quantitiy for accurate responses"
+    ],
+    "tech": ["FastAPI", "LangChain", "ChromaDB", "Ollama"],
+    "github": "https://github.com/Aakansh-C/Personal-Chat-Bot",
+    "live": "",
+    "featured": true
+  },
+  {
+    "id": "concrete-crack-detection",
+    "title": "Structural Concrete Defect Segmentation",
+    "category": "Computer Vision",
+    "description": "Semantic segementation model engineered to detect and segment hairline fractures across irregular concrete surface textures",
+    "highlights": [
+      "Custom training pipline built with the Unet architecture",
+      "Learnt and implemented the CutnMix data augmenation to artificially expand training dataset",
+      "Artificially created a dataset for training, along side mask pairs",
+      "Focus on improving the model attention to class imbalance in images",
+      "Utilized a combined BCE-DICE loss function to evaluate the model"
+    ],
+    "tech": ["PyTorch", "OpenCV", "UNet", "Python", "NumPy"],
+    "github": "",
+    "live": "",
+    "featured": true
+  },
+  {
+    "id": "event-qr-android",
+    "title": "Zenith Connect - Event Manager",
+    "category": "Mobile & Cloud",
+    "description": "Native Android event-management system with life improvment features",
+    "highlights": [
+      "Imeplemented the firebase authorization system for user data encryption",
+      "Fine-tuned permissions and real-time document listeners via Firebase",
+      "Implemented QR code generation and scanning for events",
+      "Implemente admin dashboard for backend app management"
+    ],
+    "tech": ["Java", "Android SDK", "Firebase Firestore", "Robolectric", "Git"],
+    "github": "https://github.com/CMPUT301F25zenith0/zenith0-connect",
+    "live": "",
+    "featured": false
+  },
+  {
+    "id": "3D-rendering-pipline",
+    "title": "3D Render Pipeline - w/Raytracing",
+    "category": "low-level programing",
+    "description": "Engineered a pipeline that renders a 3D image",
+    "highlights": [
+      "Engineered a system that generates a 3D image of spheres and shadows from ppm data",
+      "Implemented a raytracing stage that improved image quality and shadow accuracy by 9x",
+      "Inter connected 8 files, handling all memory executions enabling image rendering with zero memory leaks"
+    ],
+    "tech": ["C", "Git"],
+    "github": "",
+    "live": "",
+    "featured": false
+  }, 
+  {
+    "id": "image-classification",
+    "title": "CIFAR-10 Image Classification",
+    "category": "Computer Vision",
+    "description": "Engineered a pipeline to train custom architecture for CIFAR-10 image classification",
+    "highlights": [
+      "**"
+    ],
+    "tech": ["Python", "Torch Vision", "Pytorch"],
+    "github": "",
+    "live": "",
+    "featured": false
+  }
+  
+]

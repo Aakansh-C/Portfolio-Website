@@ -96,7 +96,7 @@ const handleSubmit = async (e) => {
   ];
 
   return (
-    <div className="w-full max-w-5xl mx-auto rounded-3xl border border-white/10 bg-white/[0.02] backdrop-blur-sm overflow-hidden flex flex-col shadow-2xl">
+    <div className="w-full max-w-5xl mx-auto rounded-3xl border border-white/10 bg-white/2 backdrop-blur-sm overflow-hidden flex flex-col shadow-2xl">
       {/* Header */}
       <div className="px-6 py-4 border-b border-white/10 flex items-center justify-between bg-black/40">
         <div className="flex items-center gap-3">
@@ -115,7 +115,7 @@ const handleSubmit = async (e) => {
       </div>
 
       {/* Chat Messages */}
-      <div className="p-6 space-y-4 max-h-[420px] min-h-[300px] overflow-y-auto font-sans text-sm">
+      <div className="p-6 space-y-4 max-h-105 min-h-75 overflow-y-auto font-sans text-sm">
         {messages.map((msg, idx) => (
           <div
             key={idx}
@@ -133,7 +133,7 @@ const handleSubmit = async (e) => {
               className={`rounded-2xl px-4 py-3 max-w-[85%] sm:max-w-[75%] leading-relaxed ${
                 msg.role === "user"
                   ? "bg-accent-violet text-white"
-                  : "bg-white/[0.05] border border-white/10 text-foreground"
+                  : "bg-white/5 border border-white/10 text-foreground"
               }`}
             >
               {msg.content}
@@ -164,7 +164,7 @@ const handleSubmit = async (e) => {
           <button
             key={i}
             onClick={() => set_Input(prompt)}
-            className="text-xs px-3 py-1 rounded-full border border-white/10 bg-white/[0.03] hover:border-accent-cyan/40 text-foreground/70 hover:text-foreground transition"
+            className="text-xs px-3 py-1 rounded-full border border-white/10 bg-white/3 hover:border-accent-cyan/40 text-foreground/70 hover:text-foreground transition"
           >
             {prompt}
           </button>
@@ -181,7 +181,7 @@ const handleSubmit = async (e) => {
           value={input}
           onChange={(e) => set_Input(e.target.value)}
           placeholder="Ask a question about Aakansh's resume, projects, or background..."
-          className="flex-1 bg-white/[0.05] border border-white/10 focus:border-accent-cyan text-foreground placeholder:text-foreground/40 rounded-xl px-4 py-2.5 text-sm outline-none transition"
+          className="flex-1 bg-white/5 border border-white/10 focus:border-accent-cyan text-foreground placeholder:text-foreground/40 rounded-xl px-4 py-2.5 text-sm outline-none transition"
         />
         <button
           type="submit"

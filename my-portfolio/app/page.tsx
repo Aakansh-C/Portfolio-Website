@@ -91,14 +91,16 @@ export default function Home() {
 
   return (
     <div className="relative min-h-screen bg-[#0a0d14] text-foreground selection:bg-accent-violet selection:text-white overflow-hidden">
-      <div className="pointer-events-none absolute top-[-10%] left-[-10%] w-[500px] h-[500px] rounded-full bg-accent-cyan/10 blur-[130px]" />
-      <div className="pointer-events-none absolute top-[20%] right-[-5%] w-[450px] h-[450px] rounded-full bg-accent-violet/15 blur-[140px]" />
+      <div className="pointer-events-none absolute top-[-10%] left-[-10%] w-125 h-125 rounded-full bg-accent-cyan/10 blur-[130px]" />
+      <div className="pointer-events-none absolute top-[20%] right-[-5%] w-112.5 h-112.5 rounded-full bg-accent-violet/15 blur-[140px]" />
       <Navbar />
 
       <main className="max-w-6xl mx-auto px-6 py-16">
         <section className="flex flex-col md:flex-row items-center gap-8 mb-16">
           {/* Headshot Image */}
-          <div className="relative w-36 h-36 md:w-44 md:h-44 shrink-0 overflow-hidden rounded-full border-2 border-accent-cyan/40 shadow-lg">
+          <div className="relative group w-36 h-36 md:w-44 md:h-44 shrink-0">
+          <div className="absolute -inset-1.5 rounded-full bg-gradient-to-r from-accent-cyan/40 to-accent-violet/40 blur-md opacity-70 group-hover:opacity-100 transition duration-500" />
+          <div className="relative w-full h-full overflow-hidden rounded-full border-2 border-accent-cyan/40 shadow-lg">
             <Image
               src="/Headshot 2.jpg"
               alt="Profile Headshot"
@@ -108,6 +110,7 @@ export default function Home() {
               priority
             />
           </div>
+        </div>
 
           {/* Name & Introduction */}
           <div className="grid grid-cols-1 md:grid-cols-5 gap-6 items-center flex-1">
@@ -121,7 +124,7 @@ export default function Home() {
               <div className="mt-4 flex items-center h-8">
                 <span className="inline-flex items-center text-sm px-3 py-1 rounded-md bg-white/5 border border-white/10 text-accent-cyan font-mono font-medium">
                   {displayed_Text}
-                  <span className="ml-1 inline-block w-[2px] h-4 bg-accent-cyan animate-pulse" />
+                  <span className="ml-1 inline-block w-0.5 h-4 bg-accent-cyan animate-pulse" />
                 </span>
               </div>
             </div>
