@@ -54,6 +54,24 @@ const handleSubmit = async (e) => {
     // Once the website is deployed using Vercel, a new proxy will be created to connect to the backend API. 
     // Local host is only for the local machines access, and exposing it to the public is a security risk for the machine 
     // Attempt API submission and response handling
+
+    /* Possible Solution 1 - Gemini used for initial research
+      Using cloudlfare, a tunnel access can be made to the localport:8000 on my local machine.
+      It creates a an encrypted tunnel access through an HTTP link (randomly generated)
+      This can be then secured more by requiring an API key
+      By having the client side use its local api/chat/ route.js access it stops the actual tunnel HTTP and API key from being public on the deployed webpage
+      Need to test this locally and see if I can get a temp tunnel access link to work as a backend access to localport:8000
+        If this were done to have a permenant HTTP tunnel link, then anytime the app.py script is runnning on my machine, port8000 will be live and the chatbot will be active
+        And local machine will be protected.
+      Store the API key as a local env variable --> this will be in the git-ignore
+        Apparently you can set env variables in vercel which are protect.
+        So the secret API key is never see on client side
+      
+      Reverse Tunnel ("Outbound-Only" Setup):
+        Your computer initiates the connection outward to Cloudflare's servers using standard outgoing traffic (port 7844 or 443)—the exact 
+        same way your web browser makes an outbound connection when you open a website. Because your machine initiated it, your home router permits 
+        it without any special ports being opened.
+     */
     try {
       const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000/api/chat";
 
