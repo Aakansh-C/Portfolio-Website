@@ -36,27 +36,22 @@ export default function Home() {
   useEffect(() => {
     const checkConnection = async () => {
       try {
-        // API URL --> Local for testing
-        const res = await fetch(API_URL, {
+        const res = await fetch("/api/chat", {
           method: "GET",
-          headers: { "Content-Type": "application/json" },
           signal: AbortSignal.timeout(5000),
         });
 
-        // Mark connected if the server returns an Ok response, otherwise mark disconnected
         set_Is_Connected(res.ok);
       } catch (err) {
-        // Failed to reach the server, network drop, or server down
         set_Is_Connected(false);
       }
     };
+
     checkConnection();
-
-    // Ping every 15 seconds to update live status
-    const interval = setInterval(checkConnection, 10000);
+    // Ping every 30 seconds to update live status
+    const interval = setInterval(checkConnection, 30000);
     return () => clearInterval(interval);
-  }, [API_URL]);
-
+  }, []);
 
 
   // Typewriter Effect for Skills

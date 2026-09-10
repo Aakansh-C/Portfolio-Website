@@ -72,26 +72,27 @@ const handleSubmit = async (e) => {
         same way your web browser makes an outbound connection when you open a website. Because your machine initiated it, your home router permits 
         it without any special ports being opened.
      */
-    try {
-      const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000/api/chat";
 
-      const response = await fetch(API_URL, {
+    
+
+        
+    try {
+      // Call Next.js internal API route
+      const response = await fetch("/api/chat", {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
-        // Fixed: Use "query" to match app.py's QueryRequest schema
+        headers: {
+          "Content-Type": "application/json",
+        },
         body: JSON.stringify({ query: currentInput }),
       });
 
-      // Error Catcher
       if (!response.ok) throw new Error("Failed to fetch response");
 
-      // Parse the response and update the messages state with response
       const data = await response.json();
       set_Messages((prev) => [
         ...prev,
         { role: "assistant", content: data.response },
       ]);
-
     } catch (error) {
       set_Messages((prev) => [
         ...prev,
