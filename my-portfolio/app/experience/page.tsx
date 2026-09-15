@@ -27,8 +27,8 @@ export default function ExperiencePage() {
           {/*Over the course of my research and industry work, I have specialized in building practical machine learning systems—from semantic segmentation architectures to LLM-driven applications.
            I thrive in team environments where experimental research meets real-world software engineering, turning ambiguous technical problems into performant production tools. */}
           <p className="text-base sm:text-lg text-foreground/75 max-w-2xl leading-relaxed">
-           Over the course of my research and industry work, I have specialized in building practical machine learning systems from semantic segmentation architectures to LLM-driven applications.
-           I thrive in team environments where experimental research meets real-world software engineering, turning ambiguous technical problems into performant production tools.
+           Bridging experimental research with robust software engineering, I build practical machine learning systems that move beyond notebooks into production. 
+           My experience spans semantic segmentation models, LLM architectures, and the scalable API layers that connect them to real users.
           </p>
         </section>
 

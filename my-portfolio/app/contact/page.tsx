@@ -130,7 +130,7 @@ export default function ContactPage() {
 
           {/* Resume Download */}
           <a
-            href="data/Resume - Aakansh Chatterjee.pdf"
+            href="/Resume-Aakansh_Chatterjee.pdf"
             download="Aakansh_Chatterjee_Resume.pdf"
             className="flex items-center gap-3 p-4 rounded-xl border border-accent-cyan/30 bg-accent-cyan/5 hover:bg-accent-cyan/10 transition group"
             >

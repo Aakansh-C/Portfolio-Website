@@ -30,8 +30,6 @@ export default function Home() {
   const [is_Deleting, set_Is_Deleting] = useState(false);
 
 
-  const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000/api/chat";
-
   // Ping API endpoint to check for Chatbot connection status
   useEffect(() => {
     const checkConnection = async () => {
@@ -101,40 +99,37 @@ export default function Home() {
               alt="Profile Headshot"
               fill
               sizes="(max-width: 768px) 144px, 176px"
-              className="object-cover"
+              className="object-cover "
               priority
             />
           </div>
         </div>
 
-          {/* Name & Introduction */}
-          <div className="grid grid-cols-1 md:grid-cols-5 gap-6 items-center flex-1">
-            <div className="md:col-span-2">
-              <h1 className="text-3xl sm:text-4xl md:text-4xl font-bold tracking-tight">
-                Aakansh <br />
-                <span className="inline-block translate-x-3 text-gray-300">Chatterjee</span>
-              </h1>
+        {/* Name & Introduction */}
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 items-center flex-1">
+          <div className="md:col-span-3">
+            <h1 className="text-3xl sm:text-4xl md:text-4xl font-bold tracking-tight">
+              Aakansh <br />
+              <span className="inline-block translate-x-3 text-gray-300">Chatterjee</span>
+            </h1>
 
-              {/* Cycling Typewriter Skill Badge */}
-              <div className="mt-4 flex items-center h-8">
-                <span className="inline-flex items-center text-sm px-3 py-1 rounded-md bg-white/5 border border-white/10 text-accent-cyan font-mono font-medium">
-                  {displayed_Text}
-                  <span className="ml-1 inline-block w-0.5 h-4 bg-accent-cyan animate-pulse" />
-                </span>
-              </div>
-            </div>
-
-            {/* Short Introduction */}
-            <div className="flex flex-col gap-3 md:col-span-3">
-              <p className="text-base md:text-lg text-foreground/90 leading-relaxed">
-                Hi,<br /> I am Aakansh, currently a 21 year old student at the University of Alberta.
-                Pursuing a degree in computer science majoring in Artificial Intelligence and Machine Learning.
-                I have a strong passion for technology and always intrigued by the puzzles and problems around me.
-                I enjoy tackling challenges that push me to think critically and creatively. 
-                I am looking to apply my skills and knowledge to real-world projects, those that require innovative solutions, attention to detail and are driven to make an impact.
-              </p>
+            {/* Cycling Typewriter Skill Badge */}
+            <div className="mt-4 flex items-center h-8">
+              <span className="inline-flex items-center text-sm px-3 py-1 rounded-md bg-white/5 border border-white/10 text-accent-cyan font-mono font-medium">
+                {displayed_Text}
+                <span className="ml-1 inline-block w-0.5 h-4 bg-accent-cyan animate-pulse" />
+              </span>
             </div>
           </div>
+
+          {/* Short Introduction*/}
+          <div className="flex flex-col gap-3 md:col-span-9">
+            <span className="text-xl md:text-2xl font-bold text-foreground/90 leading-relaxed">Hi,</span>
+            <p className="text-base md:text-lg text-foreground/90 leading-relaxed">
+              Welcome to my portfolio. I am a fourth-year Computing Science student at the University of Alberta focused on leveraging software engineering, machine learning, and artificial intelligence to build practical tools that solve real-world problems. My technical toolkit centers on Python, C, and JavaScript, with hands-on experience using frameworks such as PyTorch, Torchvision, TensorFlow, OpenCV and more. My work spans building an end-to-end computer vision tool for real-world applications, developing an image generator with anti-aliasing in C, and creating this portfolio using Next.js. Outside of technical projects, I enjoy working out, playing sports, gaming, and exploring culinary recipes. I am actively seeking internship opportunities for the January, May, and September 2027 terms. 
+            </p>
+          </div>
+        </div>
         </section>
 
         {/* Chatbot Section */}

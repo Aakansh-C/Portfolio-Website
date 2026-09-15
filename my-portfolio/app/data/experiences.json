@@ -8,10 +8,10 @@
     "type": "Research",
     "description": "Developed an image segementation pipeline based on the Unet architecture & Structured and performed large-scale solar analysis for photovoltaic (PV) energy generation for University of Alberta campus buildings",
     "highlights": [
-      "Engineered an end-to-end semantic segmentation pipeline using a U-Net backbone to detect fine-grained surface defects and structural cracks across tiled concrete imagery.",
-      "Integrated CutMix data augmentation techniques into the training workflow, doubling validation Dice coefficients by mitigating background noise and class imbalance.",
-      "Optimized loss functions and evaluation protocols to evaluate Dice and IoU metrics, consistently outperforming baseline segmentation models on low-contrast structural surfaces.",
-      "Curated and annotated a custom 40+ image benchmark dataset, applying targeted image-processing filters to enhance fine-crack visibility and boost edge detection."
+      "Engineered an end-to-end semantic segmentation pipeline using a U-Net backbone to detect fine-grained surface defects and structural cracks across tiled concrete imagery",
+      "Integrated CutMix data augmentation techniques into the training workflow, doubling validation Dice coefficients by mitigating background noise and class imbalance",
+      "Optimized loss functions and evaluation protocols to evaluate Dice and IoU metrics, consistently outperforming baseline segmentation models on low-contrast structural surfaces",
+      "Curated and annotated a custom 40+ image benchmark dataset, applying targeted image-processing filters to enhance fine-crack visibility and boost edge detection"
     ],
     "skills": ["PyTorch", "Tensor Flow", "OpenCV", "UNet", "Python", "Data Augmentation", "Google Suite Apps", "ForgeSolar", "MatLab"]
   },
@@ -23,10 +23,12 @@
     "location": "Edmonton, AB",
     "period": "August 2023 - October 2024 ",
     "type": "Support Staff",
-    "description": "*********************",
+    "description": "Fostered a team of 18 residents to create a cohesive team. Solved growing complex problems in high-stress situations ",
     "highlights": [
-      "**************"
+      "Led and managed a team of 18 resident assistants, coaching through staff meetings and mentorship, collaborating cross-functionally to improve engagement and reduce escalations",
+      "Delivered excellent support as a Resident Assistant, resulting in my selection as a Senior Resident Assistant",
+      "Utilized problem solving and communication skills to improve floor engagement for workshops and programs by 10%"
     ],
-    "skills": ["***"]
+    "skills": ["Google Suite Apps","Time Managment", "Team Managment", "Communication", "Teamwork"]
   }
 ]
